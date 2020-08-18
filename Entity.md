@@ -1,0 +1,1 @@
+`Entities` are annotations of spans of text representing things such as `Condition-Name`, `Location`, or `Eq-Value`. Unlike [Events](../wiki/event), `Entities` have no arguments, and are standalone annotations (though they are often used as arguments for [Events](../wiki/event)).

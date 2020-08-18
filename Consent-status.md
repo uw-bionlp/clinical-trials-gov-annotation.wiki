@@ -1,0 +1,1 @@
+**Don't annotate** consenting status. Because clinical trials require participants to sign an informed consent (at least in the United States), you may see criteria similar to the below examples a lot. However for the purposes of this project there is no need to annotate them.

@@ -1,0 +1,1 @@
+Clinical Trials Gov Annotation Guidelines - June 2020 by Nic Dobbins (ndobb@uw.edu)

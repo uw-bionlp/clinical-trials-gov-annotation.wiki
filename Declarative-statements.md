@@ -1,0 +1,1 @@
+**Don't annotate** statements which refer to what *will* happen during the trial. These are often written something like, *"Patients will be matched for age and given ...."*.
