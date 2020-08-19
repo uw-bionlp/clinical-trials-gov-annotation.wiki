@@ -5,6 +5,7 @@
   - **hospital**
   - **unit**
   - **room**
+  - **emergency-dept**
 - **If a geographic location of residence**, the `Type` should be annotated as a **residence**.
 
 ## Examples 
