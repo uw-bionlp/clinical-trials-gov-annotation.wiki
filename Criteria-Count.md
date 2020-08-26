@@ -17,3 +17,4 @@ A phrase such as ***2 of the 3 criteria***.
 - **Min-Value** - An [Equality Comparison](../wiki/eq-comparison) which represents the minimum number of criteria that must be met.
 - **Max-Value** - An [Equality Comparison](../wiki/eq-comparison) which represents the maximum number of criteria that may be met.
 - **Criteria** - One or more [Events](../wiki/event) which represent criteria.
+- **Temporality** - An [Equality Comparison](../wiki/eq-comparison) period the `Criteria-Count` occurred or was diagnosed in.
