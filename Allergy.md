@@ -25,5 +25,6 @@ If phrases such as ***allergy to*** or ***allergic to*** are used, annotate thos
 
 ## Arguments
 - **Name** - One or more `Allergy-Names`, [Drugs](../wiki/drug), or [Procedures](../wiki/procedure) representing a substance or operation causing an allergic reaction.
+- **Minimum-Count** - An [Equality Comparison](../wiki/eq-comparison) representing the minimum number of times an `Allergy` or allergies must be recorded.
 - **Severity** - The [Severity](../wiki/severity) of the `Allergy`.
 - **Temporality** - An [Eq-Comparison](../wiki/eq-comparison] referring to the date the allergy was identified or began.
