@@ -20,5 +20,6 @@ Same as the `Drug-Name`.
 - **Location** - The physical [Location](../wiki/location) the drug was ordered or given at.
 - **Minimum-Count** - An [Equality Comparison](../wiki/eq-comparison) representing the The minimum number of times a `Drug` event must occur, e.g., "... **at least twice** in the past year".
 - **Name** - A `Drug-Name`.
+- **Provider** - The [Provider](../wiki/provider) giving a prescription or order of the `Drug`.
 - **Recency** - An optional [Recency](../wiki/recency) annotation indicating whether use of a `Drug` must be the first or most recent.
 - **Temporality** - An [Equality Comparison](../wiki/eq-comparison) representing the time period a `Drug` event occurred in.
