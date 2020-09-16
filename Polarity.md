@@ -6,6 +6,8 @@
 - **high**
 - **medium**
 - **low**
+- **reactive**
+- **non-reactive**
 
 ## Trigger
 Phrases such as ***normal***, ***positive***, ***negative***, ***high***, or ***low***.
