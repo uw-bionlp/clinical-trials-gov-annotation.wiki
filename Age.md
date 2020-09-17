@@ -14,4 +14,4 @@ A phrase such as ***aged***, ***age***, or ***old***.
 
 ## Arguments
 - **Eq-Comparison** - One or more [Equality Comparisons](../wiki/eq-comparison) in relation to `Age`.
-- **Temporality** - An [Equality Comparisons](../wiki/eq-comparison) in relation to time of an `Age`.
+- **Temporality** - An [Equality Comparison](../wiki/eq-comparison) in relation to time of an `Age`.
