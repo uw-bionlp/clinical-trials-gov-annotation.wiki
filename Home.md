@@ -6,8 +6,7 @@
 
 Welcome to the clinical-trials-gov wiki! This is the central annotation guideline page, and is a work-in-progress. The purpose of this annotation is to produce gold-standard human-annotated training and test data for training machine learning models to derive clinical criteria from free-text documents. The corpus here is documents parsed from https://clinicaltrials.gov, limited to documents from 2018 and onwards.
 
-# Aims
-![img](https://user-images.githubusercontent.com/10424962/84860224-8c280b80-b023-11ea-8e9f-3c92fda09504.png)
+![image](https://user-images.githubusercontent.com/10424962/94321951-e818ff00-ff45-11ea-977b-386f74e40c34.png)
 
 # Table of Contents
 ### **[Home](../wiki)**
