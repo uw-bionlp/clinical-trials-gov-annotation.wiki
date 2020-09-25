@@ -6,7 +6,7 @@ The word ***family*** or a given family member's role, such as ***mother*** or *
 ## Examples
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/85181497-ee0e8e00-b23a-11ea-909c-8d8e410707a6.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94324144-5ca36c00-ff4d-11ea-90e7-f23453e1d26a.png" />
     </div>
     <sub>Example of 'Family-Member' criteria for history of sudden death.
     </sub>
