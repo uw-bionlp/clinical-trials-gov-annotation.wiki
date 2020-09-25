@@ -21,7 +21,7 @@ Why not annotate commas as [Or](../wiki/or)? For one, it gets messy and unreadab
 ## Implicit Or example
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/85184947-c0c7dd00-b246-11ea-8ac1-cd09c651de2f.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94322472-8d80a280-ff47-11ea-99d2-1c095815de1b.png" />
     </div>
     <sub>Implicitly Or'd criteria. 'cognitive disorders', 'psychotic disorders', and 'bipolar disorder' have commas separating them, but are not annotated. Only the 'Or' between 'bipolar disorder' and 'substance abuse' is annotated, because it is explicit.
     </sub>
