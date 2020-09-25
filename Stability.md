@@ -28,7 +28,7 @@ Phrases such as ***changes*** or ***stable***.
 
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/86175419-28e4b180-bad8-11ea-9907-ee02c53b8640.png"/>
+        <img src="https://user-images.githubusercontent.com/10424962/94324406-9fb20f00-ff4e-11ea-9a90-3b62286db697.png"/>
     </div>
     <sub>Example of 'Stability' referring to lack of stability in cardiac disease.
     </sub>
