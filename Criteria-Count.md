@@ -6,7 +6,7 @@ A phrase such as ***2 of the 3 criteria***.
 ## Examples 
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/85227889-ef53ce00-b394-11ea-8616-f22d9353d549.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94324579-54e4c700-ff4f-11ea-9e15-22c9146a758b.png" />
     </div>
     <sub>Example of 'Criteria Count' with 3 of 4 criteria.
     </sub>
