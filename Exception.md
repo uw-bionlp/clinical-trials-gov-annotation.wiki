@@ -16,7 +16,7 @@ A phrase such as ***other than***, ***excluding***, or ***except***.
 
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/85324412-a6784400-b47e-11ea-90fc-0e4abfcd4326.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94322756-30392100-ff48-11ea-9ab5-5045997bb231.png" />
     </div>
     <sub>Example of an 'Exception' of aspirin from other anticoagulant types.
     </sub>
