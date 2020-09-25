@@ -6,7 +6,7 @@ The word ***risk***.
 ## Examples 
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/85227008-43f44a80-b38f-11ea-9cc2-752d1dfce62e.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94324338-4813a380-ff4e-11ea-9d66-67a0db562f46.png" />
     </div>
     <sub>Example of a 'Risk' for suicide.
     </sub>
