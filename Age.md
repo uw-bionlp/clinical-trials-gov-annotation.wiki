@@ -8,7 +8,7 @@ A phrase such as ***aged***, ***age***, or ***old***.
     <div>
         <img src="https://user-images.githubusercontent.com/10424962/94322344-1f3be000-ff47-11ea-8169-b17b5eac61eb.png" />
     </div>
-    <sub>Example of 'Age' > 18 years.
+    <sub>Example of 'Age' greater than or equals 18 years.
     </sub>
 </div>
 
