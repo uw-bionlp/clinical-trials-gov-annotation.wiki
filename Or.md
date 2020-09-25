@@ -24,7 +24,7 @@ The word ***or***, or phrase such as ***and/or***. If the surrounding criteria l
 <br>
 
 ## Exceptions
-If examples or instances of an `Event` ***follow in parentheses***, `Or` ***should not*** be annotated, and instead individual examples (sepsis, pneumonia, urinary tract infection) should each be annotated as an [Example Of](../wiki/example-of) the condition (e.g., bacterial infection):
+If examples or instances of an `Event` ***follow in parentheses***, `Or` ***should not*** be annotated, and instead individual examples (sepsis, pneumonia, urinary tract infection) should each be annotated as an [Example Of](../wiki/example-of) the condition (e.g., bacterial infection).
 
 See the [Commas that mean Or section](../wiki/commas-that-mean-or) for more information.
 
