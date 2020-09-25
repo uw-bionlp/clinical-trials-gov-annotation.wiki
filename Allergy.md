@@ -16,7 +16,7 @@ If phrases such as ***allergy to*** or ***allergic to*** are used, annotate thos
 
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/85193646-6139f380-b27f-11ea-84ca-a6b42db542db.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94324506-00d9e280-ff4f-11ea-83ba-10676adfe465.png" />
     </div>
     <sub>Example of 'Allergy' to local anesthetics, fentanyl, or hydromorphone.
     </sub>
