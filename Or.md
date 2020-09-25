@@ -26,15 +26,6 @@ The word ***or***, or phrase such as ***and/or***. If the surrounding criteria l
 ## Exceptions
 If examples or instances of an `Event` ***follow in parentheses***, `Or` ***should not*** be annotated, and instead individual examples (sepsis, pneumonia, urinary tract infection) should each be annotated as an [Example Of](../wiki/example-of) the condition (e.g., bacterial infection):
 
-<div>
-    <div>
-        <img src="../raw/master/images/or2.png" />
-    </div>
-    <sub>Example of 'Example of' conditions. Because the examples refer to a single primary 'Event' annotation, they are not joined by 'Or' annotations
-    </sub>
-</div>
-<br>
-
 See the [Commas that mean Or section](../wiki/commas-that-mean-or) for more information.
 
 ## Arguments
