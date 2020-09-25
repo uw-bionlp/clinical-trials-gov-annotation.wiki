@@ -9,6 +9,7 @@ Welcome to the clinical-trials-gov wiki! This is the central annotation guidelin
 Examples:
 ![image](https://user-images.githubusercontent.com/10424962/94321951-e818ff00-ff45-11ea-977b-386f74e40c34.png)
 
+
 ![image](https://user-images.githubusercontent.com/10424962/94322756-30392100-ff48-11ea-9ab5-5045997bb231.png)
 
 # Table of Contents
