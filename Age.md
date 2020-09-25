@@ -6,7 +6,7 @@ A phrase such as ***aged***, ***age***, or ***old***.
 ## Examples 
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/84838519-7c8ecf80-afef-11ea-9897-4102c5f28772.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94322344-1f3be000-ff47-11ea-8169-b17b5eac61eb.png" />
     </div>
     <sub>Example of 'Age' > 18 years.
     </sub>
