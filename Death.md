@@ -6,7 +6,7 @@ A phrase such as ***death*** or ***deceased***.
 ## Examples
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/85169301-759ad380-b220-11ea-8638-bbe02be95f19.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94323086-58754f80-ff49-11ea-995a-208de3883222.png" />
     </div>
     <sub>Example of 'Death' as a 'Risk' due to an illness.
     </sub>
