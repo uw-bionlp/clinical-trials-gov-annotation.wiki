@@ -1,7 +1,7 @@
 `Criteria Count` refers to a minimum number of criteria which must be met in order for a patient to be included in a cohort.
 
 ## Trigger
-A phrase such as ***2 of the 3 criteria***.
+A phrase such as ***the following criteria***.
 
 ## Examples 
 <div>
