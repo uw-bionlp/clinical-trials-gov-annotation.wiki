@@ -22,7 +22,7 @@ A full expression of comparison, such as ***within the past 6 weeks***, ***>= 10
 ## Examples
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/84841370-f5455a00-aff6-11ea-9c7e-4a246c1a3584.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94647329-13cd1980-02a5-11eb-97a0-b9ec24e666fe.png" />
     </div>
     <sub>Example of an 'Equality Comparison' for Karnofsky performance status greater than or equal to 70%.
     </sub>
