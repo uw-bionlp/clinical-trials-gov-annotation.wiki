@@ -72,11 +72,22 @@ A full expression of comparison, such as ***within the past 6 weeks***, ***>= 10
 
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/85758411-27288180-b6c5-11ea-9d1a-d8f9d150f093.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94647832-2c89ff00-02a6-11eb-8f22-1fd57f282fbb.png" />
     </div>
-    <sub>Example of 'Equality Comparison' for no greater than 10 years. Note the a 'Negation' of the 'Equality Comparison' is also annotated.
+    <sub>Example of 'Equality Comparison' for an 'active' infection.
     </sub>
 </div>
+
+---
+
+<div>
+    <div>
+        <img src="https://user-images.githubusercontent.com/10424962/94647894-4cb9be00-02a6-11eb-9409-229531527550.png" />
+    </div>
+    <sub>Example of 'Equality Comparison' for an 'past' keloid formation.
+    </sub>
+</div>
+
 <br>
 
 ## Arguments
