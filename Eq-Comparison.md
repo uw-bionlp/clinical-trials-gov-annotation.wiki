@@ -52,7 +52,7 @@ A full expression of comparison, such as ***within the past 6 weeks***, ***>= 10
 
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/85227417-34c2cc00-b392-11ea-9b27-8649261ef915.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94647556-8dfd9e00-02a5-11eb-8a40-e8344b71fb69.png" />
     </div>
     <sub>Example of 'Equality Comparison' for 'Age' between 18 and 55.
     </sub>
