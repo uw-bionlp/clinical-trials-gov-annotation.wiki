@@ -24,7 +24,7 @@ A full expression of comparison, such as ***within the past 6 weeks***, ***>= 10
     <div>
         <img src="https://user-images.githubusercontent.com/10424962/94647329-13cd1980-02a5-11eb-97a0-b9ec24e666fe.png" />
     </div>
-    <sub>Example of an 'Equality Comparison' for Karnofsky performance status greater than or equal to 70%.
+    <sub>Example of an 'Equality Comparison' for Karnofsky performance status greater than or equal to 80%.
     </sub>
 </div>
 
