@@ -6,7 +6,7 @@ A phrase such as ***other than***, ***excluding***, or ***except***.
 ## Examples 
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/85212517-77d85d00-b308-11ea-97c1-88a84d00fa5b.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94748011-22fba800-0335-11eb-953b-c84230d6768b.png" />
     </div>
     <sub>Example of an 'Exception' of 'Condition' CDI from other 'Condition' types.
     </sub>
