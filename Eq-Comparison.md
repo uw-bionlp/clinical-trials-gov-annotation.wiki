@@ -88,6 +88,16 @@ A full expression of comparison, such as ***within the past 6 weeks***, ***>= 10
     </sub>
 </div>
 
+---
+
+<div>
+    <div>
+        <img src="https://user-images.githubusercontent.com/10424962/94648157-c5207f00-02a6-11eb-86e6-dec9acda34f1.png" />
+    </div>
+    <sub>Example of 'Equality Comparison' for 'at least 24 hours' duration after surgery.
+    </sub>
+</div>
+
 <br>
 
 ## Arguments
