@@ -42,7 +42,7 @@ A full expression of comparison, such as ***within the past 6 weeks***, ***>= 10
 
 <div>
     <div>
-        <img src="https://user-images.githubusercontent.com/10424962/84843593-2aed4180-affd-11ea-8516-d4b3ac8f06aa.png" />
+        <img src="https://user-images.githubusercontent.com/10424962/94647452-5262d400-02a5-11eb-9a55-74c686d64198.png" />
     </div>
     <sub>Example of 'Equality Comparison' for BMI > 29.9 kg/m2.
     </sub>
