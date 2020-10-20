@@ -39,4 +39,5 @@ Same as the `Observation-Name`.
 - **Provider** - A [Provider](../wiki/provider) responsible for the `Observation`.
 - **Severity** - The [Severity](../wiki/severity) of the `Observation`. 
 - **Specimen** - The `Observation-Specimen`, e.g., "tissue".
+- **Stage** - An [Equality Comparison](../wiki/eq-comparison) indicating the ***stage*** or ***grade*** of an `Observation`.
 - **Temporality** - An [Equality Comparison](../wiki/eq-comparison) representing the time period an `Observation` event occurred in.
