@@ -34,6 +34,7 @@
 - [Temporal-Connection](../wiki/temporal-connection)
 
 **[Entities](../wiki/entity)**
+- [Acuteness](../wiki/acuteness)
 - [Location](../wiki/location)
 - [Polarity](../wiki/polarity)
 - [Recency](../wiki/recency)
