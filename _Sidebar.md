@@ -34,7 +34,6 @@
 
 - Temporal & Numerical
   - [Equality-Comparison](../wiki/eq-comparison)
-  - [Recency](../wiki/recency)
   - [Temporal-Connection](../wiki/temporal-connection)
 
 - Other
