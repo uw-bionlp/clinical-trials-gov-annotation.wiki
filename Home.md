@@ -67,16 +67,6 @@ Example:
 - [Treatment-For](../wiki/treatment-for)
 - [Using](../wiki/using)
 
-**[Relations](../wiki/relation)**
-- [Abbrev-Of](../wiki/abbrev-Of)
-- [Caused-By](../wiki/caused-by)
-- [Example-Of](../wiki/example-of)
-- [Equivalent-To](../wiki/equivalent-to)
-- [Found-By](../wiki/found-by)
-- [If-Then](../wiki/if-then)
-- [Treatment-For](../wiki/treatment-for)
-- [Using](../wiki/using)
-
 ---
 
 ### What to do with...?
