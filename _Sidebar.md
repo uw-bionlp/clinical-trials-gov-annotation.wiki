@@ -4,46 +4,53 @@
 
 ### Annotation Reference
 **[Events](../wiki/event)**
-- [Age](../wiki/age)
-- [Allergy](../wiki/allergy)
-- [And](../wiki/and)
-- [Assertion](../wiki/assertion)
-- [Birth](../wiki/birth)
-- [Condition](../wiki/condition)
-- [Contraindication](../wiki/contraindication)
-- [Coreference](../wiki/coreference)
-- [Criteria-Count](../wiki/criteria-count)
-- [Death](../wiki/death)
-- [Drug](../wiki/drug)
-- [Encounter](../wiki/encounter)
-- [Equality-Comparison](../wiki/eq-comparison)
-- [Exception](../wiki/exception)
-- [Family-Member](../wiki/family-member)
-- [Immunization](../wiki/immunization)
-- [Indication](../wiki/indication)
-- [Modifier](../wiki/modifier)
-- [Negation](../wiki/negation)
-- [Observation](../wiki/observation)
-- [Or](../wiki/or)
-- [Organism](../wiki/organism)
-- [Other](../wiki/other)
-- [Procedure](../wiki/procedure)
-- [Provider](../wiki/provider)
-- [Risk](../wiki/risk)
-- [Study](../wiki/study)
-- [Temporal-Connection](../wiki/temporal-connection)
 
-**[Entities](../wiki/entity)**
-- [Acuteness](../wiki/acuteness)
-- [Location](../wiki/location)
-- [Polarity](../wiki/polarity)
-- [Recency](../wiki/recency)
-- Socio-Demographic 
+- Demographics & Family
+  - [Age](../wiki/age)
   - [Ethnicity](../wiki/ethnicity)
+  - [Family-Member](../wiki/family-member)  
   - [Language](../wiki/language)
   - [Life-Stage-And-Gender](../wiki/life-stage-and-gender)
-- [Severity](../wiki/severity)
-- [Stability](../wiki/stability)
+
+- Biomedical
+  - [Allergy](../wiki/allergy)
+  - [Birth](../wiki/birth)
+  - [Condition](../wiki/condition)
+  - [Death](../wiki/death)
+  - [Drug](../wiki/drug)
+  - [Encounter](../wiki/encounter)
+  - [Immunization](../wiki/immunization)
+  - [Observation](../wiki/observation)
+  - [Organism](../wiki/organism)
+  - [Procedure](../wiki/procedure)
+  - [Provider](../wiki/provider)
+
+- Boolean, Negations, & Conjunctives
+  - [And](../wiki/and)
+  - [Assertion](../wiki/assertion)
+  - [Exception](../wiki/exception)
+  - [Negation](../wiki/negation)
+  - [Or](../wiki/or)
+
+- Temporal & Numerical
+  - [Equality-Comparison](../wiki/eq-comparison)
+  - [Recency](../wiki/recency)
+  - [Temporal-Connection](../wiki/temporal-connection)
+
+- Other
+  - [Acuteness](../wiki/acuteness)
+  - [Contraindication](../wiki/contraindication)
+  - [Coreference](../wiki/coreference)
+  - [Criteria-Count](../wiki/criteria-count)
+  - [Indication](../wiki/indication)
+  - [Location](../wiki/location)
+  - [Modifier](../wiki/modifier)
+  - [Other](../wiki/other)
+  - [Polarity](../wiki/polarity)
+  - [Risk](../wiki/risk)
+  - [Severity](../wiki/severity)
+  - [Stability](../wiki/stability)
+  - [Study](../wiki/study)
 
 **[Relations](../wiki/relation)**
 - [Abbrev-Of](../wiki/abbrev-Of)
