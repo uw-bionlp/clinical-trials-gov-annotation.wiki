@@ -3,15 +3,13 @@
 ---
 
 ### Annotation Reference
-**[Events](../wiki/event)**
-
+**[Entities](../wiki/entity)**
 - Demographics & Family
   - [Age](../wiki/age)
   - [Ethnicity](../wiki/ethnicity)
   - [Family-Member](../wiki/family-member)  
   - [Language](../wiki/language)
   - [Life-Stage-And-Gender](../wiki/life-stage-and-gender)
-
 - Biomedical
   - [Allergy](../wiki/allergy)
   - [Birth](../wiki/birth)
@@ -24,18 +22,15 @@
   - [Organism](../wiki/organism)
   - [Procedure](../wiki/procedure)
   - [Provider](../wiki/provider)
-
 - Boolean, Negations, & Conjunctives
   - [And](../wiki/and)
   - [Assertion](../wiki/assertion)
   - [Exception](../wiki/exception)
   - [Negation](../wiki/negation)
   - [Or](../wiki/or)
-
 - Temporal & Numerical
   - [Equality-Comparison](../wiki/eq-comparison)
   - [Temporal-Connection](../wiki/temporal-connection)
-
 - Other
   - [Acuteness](../wiki/acuteness)
   - [Contraindication](../wiki/contraindication)
