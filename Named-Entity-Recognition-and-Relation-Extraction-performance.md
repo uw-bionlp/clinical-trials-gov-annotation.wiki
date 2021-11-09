@@ -4,27 +4,26 @@
 |        Acuteness|   82.6  | 97.7   |89.5 |
 |              Age|   92.1|   95.4 |   93.7        |
 |          Allergy|  100.0|   93.5 |   96.6        |
-|     Allergy_Name|  100.0|   44.4 |   61.5        |
+|     Allergy-Name|  100.0|   44.4 |   61.5        |
 |              And|   66.2|   69.9 |   68.0        |
 |        Assertion|   63.2|   65.6 |   64.4        |
-|Assertion-Negation|  48.1|   61.9 |   54.1        |
 |            Birth|  100.0|  100.0 |  100.0        |
 |        Condition|   77.6|   80.0 |   78.8        |
 |   Condition_Name|   80.3|   78.3 |   79.3        |
 | Contraindication|   83.3|   78.9 |   81.0        |
-|   Criteria_Count|  100.0|  100.0 |  100.0        |
+|   Criteria-Count|  100.0|  100.0 |  100.0        |
 |            Death|   25.0|   33.3 |   28.5        |
 |             Drug|   75.3|   86.8 |   80.7        |
 |        Drug_Name|   77.0|   87.2 |   81.8        |
 |        Encounter|   65.8|   62.7 |   64.2        |
-|   Encounter_Type|   76.9|   68.9 |   72.7        |
+|   Encounter-Type|   76.9|   68.9 |   72.7        |
 |    Eq_Comparison|   84.9|   85.1 |   85.0        |
 |      Eq_Operator|   94.2|   96.3 |   95.2        |
 |Eq_Temporal_Period|  90.4|   89.2 |   89.8        |
 |Eq_Temporal_Recency| 68.9|   76.9 |   72.7        |
 | Eq_Temporal_Unit|   95.7|   97.6 |   96.6        |
-|          Eq_Unit|   84.0|   87.6 |   85.8        |
-|         Eq_Value|   92.2|   94.9 |   93.5        |
+|          Eq-Unit|   84.0|   87.6 |   85.8        |
+|         Eq-Value|   92.2|   94.9 |   93.5        |
 |        Ethnicity|  100.0|   66.6 |   80.0        |
 |        Exception|   78.9|   71.4 |   75.0        |
 |    Family_Member|   66.6|   28.5 |   40.0        |
@@ -32,25 +31,24 @@
 |       Indication|   75.0|  100.0 |   85.7        |
 |        Insurance|    0.0|    0.0 |    0.0        |
 |         Language|   92.5|   96.1 |   94.3        |
-|Life_Stage_And_Gender|93.8|  93.2 |   93.5        |
+|Life-Stage-And-Gender|93.8|  93.2 |   93.5        |
 |         Location|   67.2|   58.7 |   62.7        |
 |         Modifier|   68.0|   57.3 |   62.4        |
 |         Negation|   76.8|   82.4 |   79.5        |
 |      Observation|   68.0|   63.0 |   65.4        |
-| Observation_Name|   72.7|   64.2 |   68.2        |
-|Observation_Specimen|66.6|   50.0 |   57.1        |
+| Observation-Name|   72.7|   64.2 |   68.2        |
+|Observation-Specimen|66.6|   50.0 |   57.1        |
 |               Or|   90.0|   94.8 |   92.3        |
 |            Other|   83.9|   97.9 |   90.3        |
 |         Polarity|   86.1|   82.6 |   84.3        |
 |        Procedure|   69.3|   73.8 |   71.4        |
-|   Procedure_Name|   73.8|   68.5 |   71.0        |
+|   Procedure-Name|   73.8|   68.5 |   71.0        |
 |         Provider|   60.0|   18.7 |   28.5        |
 |             Risk|   93.1|   96.4 |   94.7        |
 |         Severity|   86.0|   91.9 |   88.8        |
 |        Stability|   82.7|   67.6 |   74.4        |
 |            Study|   67.7|   83.7 |   74.9        |
-|Temporal_Connection| 81.7|   78.3 |   80.0        |
-
+|Temporal-Connection| 81.7|   78.3 |   80.0        |
 
 # Relation Extraction
 |Relation|Precision(%)|Recall(%)|F1(%)|
