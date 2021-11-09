@@ -9,24 +9,24 @@
 |        Assertion|   63.2|   65.6 |   64.4        |
 |            Birth|  100.0|  100.0 |  100.0        |
 |        Condition|   77.6|   80.0 |   78.8        |
-|   Condition_Name|   80.3|   78.3 |   79.3        |
+|   Condition-Name|   80.3|   78.3 |   79.3        |
 | Contraindication|   83.3|   78.9 |   81.0        |
 |   Criteria-Count|  100.0|  100.0 |  100.0        |
 |            Death|   25.0|   33.3 |   28.5        |
 |             Drug|   75.3|   86.8 |   80.7        |
-|        Drug_Name|   77.0|   87.2 |   81.8        |
+|        Drug-Name|   77.0|   87.2 |   81.8        |
 |        Encounter|   65.8|   62.7 |   64.2        |
 |   Encounter-Type|   76.9|   68.9 |   72.7        |
 |    Eq_Comparison|   84.9|   85.1 |   85.0        |
 |      Eq_Operator|   94.2|   96.3 |   95.2        |
-|Eq_Temporal_Period|  90.4|   89.2 |   89.8        |
-|Eq_Temporal_Recency| 68.9|   76.9 |   72.7        |
-| Eq_Temporal_Unit|   95.7|   97.6 |   96.6        |
+|Eq-Temporal-Period|  90.4|   89.2 |   89.8        |
+|Eq-Temporal-Recency| 68.9|   76.9 |   72.7        |
+| Eq-Temporal-Unit|   95.7|   97.6 |   96.6        |
 |          Eq-Unit|   84.0|   87.6 |   85.8        |
 |         Eq-Value|   92.2|   94.9 |   93.5        |
 |        Ethnicity|  100.0|   66.6 |   80.0        |
 |        Exception|   78.9|   71.4 |   75.0        |
-|    Family_Member|   66.6|   28.5 |   40.0        |
+|    Family-Member|   66.6|   28.5 |   40.0        |
 |     Immunization|    0.0|    0.0 |    0.0        |
 |       Indication|   75.0|  100.0 |   85.7        |
 |        Insurance|    0.0|    0.0 |    0.0        |
